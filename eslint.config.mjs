@@ -1,18 +1,21 @@
-import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+import json from "@eslint/json";
+import next from "eslint-config-next";
+import prettier from "eslint-config-prettier";
+import { defineConfig } from "eslint/config";
 
-const eslintConfig = defineConfig([
-  ...nextVitals,
-  ...nextTs,
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+export default defineConfig([
+  {
+    ignores: ["**/*.js", "**/*.cjs", "**/*.mjs"],
+  },
+
+  {
+    files: ["**/*.json"],
+    plugins: { json },
+    language: "json/json",
+    rules: {
+      ...json.configs.recommended.rules,
+      ...next.rules,
+      ...prettier.rules,
+    },
+  },
 ]);
-
-export default eslintConfig;
