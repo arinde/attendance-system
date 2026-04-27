@@ -1,0 +1,114 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Mr. Ade Coker",
+      "email": "admin@academy.com",
+      "password": "Admin1234!",
+      "role": "admin",
+      "cohortId": null,
+      "avatarInitials": "AC",
+      "enrolledDate": null
+    },
+    {
+      "id": 2,
+      "name": "Ada Okafor",
+      "email": "ada@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "AO",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 3,
+      "name": "Chidi Eze",
+      "email": "chidi@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "CE",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 4,
+      "name": "Fatima Bello",
+      "email": "fatima@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "FB",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 5,
+      "name": "Emeka Obi",
+      "email": "emeka@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "EO",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 6,
+      "name": "Ngozi Adamu",
+      "email": "ngozi@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "NA",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 7,
+      "name": "Yusuf Ibrahim",
+      "email": "yusuf@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "YI",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 8,
+      "name": "Blessing Udo",
+      "email": "blessing@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "BU",
+      "enrolledDate": "2026-02-03"
+    },
+    {
+      "id": 9,
+      "name": "Kalu Nwachukwu",
+      "email": "kalu@academy.com",
+      "password": "Student123!",
+      "role": "student",
+      "cohortId": 1,
+      "avatarInitials": "KN",
+      "enrolledDate": "2026-02-03"
+    }
+  ],
+  "cohorts": [
+    {
+      "id": 1,
+      "name": "Frontend Engineering - Cohort 3",
+      "startDate": "2026-02-03",
+      "endDate": "2026-06-30",
+      "instructor": "Mr. Ade Coker",
+      "description": "Full-stack frontend engineering with React, Next.js and TypeScript"
+    }
+  ],
+  "attendance": [
+    {"id": 1, "studentId": 2, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T08:55:00", "note": ""},
+    {"id": 2, "studentId": 3, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:02:00", "note": ""},
+    {"id": 3, "studentId": 4, "cohortId": 1, "date": "2026-02-03", "status": "late", "checkInTime": "2026-02-03T09:35:00", "note": "Traffic delay"},
+    {"id": 4, "studentId": 5, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:10:00", "note": ""},
+    {"id": 5, "studentId": 6, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T08:58:00", "note": ""},
+    {"id": 6, "studentId": 7, "cohortId": 1, "date": "2026-02-03", "status": "absent", "note": ""},
+    {"id": 7, "studentId": 8, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:05:00", "note": ""}
+  ]
+}
+ 
