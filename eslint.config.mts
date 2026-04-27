@@ -1,14 +1,16 @@
-import js from "@eslint/js";
-import globals from "globals";
-import tseslint from "typescript-eslint";
-import react from "eslint-plugin-react";
-import nextPlugin from "@next/eslint-plugin-next";
-import prettier from "eslint-config-prettier";
-import { defineConfig } from "eslint/config";
+import js from '@eslint/js';
+import globals from 'globals';
+import tseslint from 'typescript-eslint';
+import react from 'eslint-plugin-react';
+import nextPlugin from '@next/eslint-plugin-next';
+import prettier from 'eslint-config-prettier';
+import { defineConfig } from 'eslint/config';
 
 export default defineConfig([
   {
-    files: ["**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}"],
+    ignores: ['package-lock.json', 'node_modules/**', '.next/**'],
+
+    files: ['**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
     languageOptions: {
       globals: {
         ...globals.browser,
@@ -20,7 +22,7 @@ export default defineConfig([
       ...prettier.rules,
     },
     plugins: {
-      "@next/next": nextPlugin,
+      '@next/next': nextPlugin,
     },
   },
   ...tseslint.configs.recommended,
