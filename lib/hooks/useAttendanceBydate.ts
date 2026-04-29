@@ -1,6 +1,6 @@
 // lib/hooks/useAttendanceByDate.ts
 import { useQuery } from '@tanstack/react-query';
-import { client } from '../../lib/api/client';
+import { client } from '../api/client';
 import type { AttendanceRecord, User } from '../../types';
 export const useAttendanceByDate = (date: string) => {
   return useQuery({
