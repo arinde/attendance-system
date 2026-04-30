@@ -15,7 +15,10 @@
     "cy:run": "cypress run",
     "prepare": "husky",
     "test:e2e": "playwright test",
-    "test:e2e:ui": "playwright test --ui"
+    "test:e2e:ui": "playwright test --ui",
+  "cy:run:ci":    "start-server-and-test dev:all http://localhost:3000 cy:run",
+  "pw:test:ci":   "start-server-and-test dev:all http://localhost:3000 pw:test",
+  "test:push":    "jest --coverage && npm run cy:run:ci && npm run pw:test:ci"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.100.5",
@@ -38,12 +41,14 @@
     "@commitlint/config-conventional": "^20.5.0",
     "@eslint/js": "^9.39.4",
     "@eslint/json": "^1.2.0",
+    "@playwright/test": "^1.59.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/recharts": "^1.8.29",
     "concurrently": "^9.2.1",
+    "cypress": "^15.14.1",
     "eslint": "^9.39.4",
     "eslint-config-next": "^16.2.4",
     "eslint-config-prettier": "^10.1.8",
@@ -54,6 +59,7 @@
     "lint-staged": "^16.4.0",
     "msw": "^2.13.6",
     "prettier": "^3.8.3",
+    "start-server-and-test": "^3.0.2",
     "tailwindcss": "^4",
     "typescript": "^5",
     "typescript-eslint": "^8.59.1"

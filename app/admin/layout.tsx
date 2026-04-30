@@ -1,4 +1,4 @@
-import { AdminSidebar } from '@/components/sidebars/AdminSidebar';
+import { AdminSidebar } from '../../components/sidebar/AdminSidebar';
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (

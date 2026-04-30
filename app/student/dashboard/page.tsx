@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import { BarChart2, CheckCircle2, Clock, XCircle } from 'lucide-react';
+import { BarChart2, CheckCircle2, Clock, XCircle, ScanQrCode, CalendarCheck } from 'lucide-react';
 import { getUser } from '@/lib/auth';
 import { useStudentAttendance } from '@/lib/hooks/useStudentAttendance';
 import { buildMonthlySummaries } from '@/lib/utils/attendanceStats';
@@ -38,6 +38,12 @@ export default function StudentDashboardPage() {
   const recentRecords = [...records].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
 
   const monthlySummaries = buildMonthlySummaries(records);
+  const currentMonthLabel = new Date().toLocaleDateString('en-GB', {
+    month: 'short',
+    year: 'numeric',
+  });
+  const currentMonthSummary = monthlySummaries.find((s) => s.month === currentMonthLabel);
+  const currentMonthPct = currentMonthSummary?.percentage ?? 0;
 
   if (!user) return null;
 
@@ -55,7 +61,7 @@ export default function StudentDashboardPage() {
           onClick={() => router.push('/student/check-in')}
           className="bg-indigo-600 hover:bg-indigo-700 gap-2"
         >
-          <CheckCircle2 className="w-4 h-4" />
+          <ScanQrCode className="w-4 h-4" />
           Scan Check In
         </Button>
       </div>
@@ -181,6 +187,55 @@ export default function StudentDashboardPage() {
             >
               View All Records
             </Button>
+          </CardContent>
+        </Card>
+      </div>
+
+      {/* sumary + reminders */}
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <Card className="bg-blue-600 my-auto rounded-2xl border-0 shadow-sm">
+          <CardContent>
+            <CardTitle className="text-white ">Cohort Milestones</CardTitle>
+            <span className="text-sm text-gray-300">
+              You have completed {currentMonthPct}% of your current modules attendance requirement
+            </span>
+            <div className="mt-3 w-full rounded-full bg-white/20 h-3 overflow-hidden">
+              <div
+                className="h-2 rounded-full bg-white transition-all duration-300"
+                style={{ width: `${currentMonthPct}%` }}
+              />
+            </div>
+          </CardContent>
+        </Card>
+        {/* Reminder */}
+        <Card className="rounded-2xl border-0 shadow-sm my-auto">
+          <CardContent className="flex items-start gap-4 p-5">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-100">
+              <CalendarCheck className="h-5 w-5 text-amber-600" />
+            </span>
+            <div>
+              <p className="mb-0.5 text-[10px] font-bold uppercase tracking-widest text-amber-600">
+                Reminder
+              </p>
+              <p className="font-semibold text-gray-800">Module 4 Review</p>
+              <p className="text-xs text-gray-400">Tomorrow · 10:00 AM</p>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Feedback */}
+        <Card className="rounded-2xl border-0 shadow-sm my-auto">
+          <CardContent className="flex items-start gap-4 p-3">
+            <AvatarInitials initials="SJ" className="h-10 w-10 shrink-0" />
+            <div>
+              <p className="mb-1 text-[10px] font-bold uppercase tracking-widest text-[#6366F1]">
+                Feedback
+              </p>
+              <p className="text-xs italic text-gray-700">
+                "Great consistency this week, Ada! Keep it up."
+              </p>
+              <p className="mt-1 text-[11px] text-gray-400">— Prof. Sarah Jenkins</p>
+            </div>
           </CardContent>
         </Card>
       </div>

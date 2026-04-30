@@ -103,6 +103,7 @@
   ],
   "attendance": [
     {"id": 1, "studentId": 2, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T08:55:00", "note": ""},
+    {"id": 9, "studentId": 2, "cohortId": 1, "date": "2026-04-03", "status": "present", "checkInTime": "2026-02-03T08:55:00", "note": ""},
     {"id": 2, "studentId": 3, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:02:00", "note": ""},
     {"id": 3, "studentId": 4, "cohortId": 1, "date": "2026-02-03", "status": "late", "checkInTime": "2026-02-03T09:35:00", "note": "Traffic delay"},
     {"id": 4, "studentId": 5, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:10:00", "note": ""},
