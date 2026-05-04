@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Mr. Ade Coker",
       "email": "admin@academy.com",
       "password": "Admin1234!",
@@ -11,7 +11,7 @@
       "enrolledDate": null
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Ada Okafor",
       "email": "ada@academy.com",
       "password": "Student123!",
@@ -21,7 +21,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Chidi Eze",
       "email": "chidi@academy.com",
       "password": "Student123!",
@@ -31,7 +31,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Fatima Bello",
       "email": "fatima@academy.com",
       "password": "Student123!",
@@ -41,7 +41,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Emeka Obi",
       "email": "emeka@academy.com",
       "password": "Student123!",
@@ -51,7 +51,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Ngozi Adamu",
       "email": "ngozi@academy.com",
       "password": "Student123!",
@@ -61,7 +61,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "Yusuf Ibrahim",
       "email": "yusuf@academy.com",
       "password": "Student123!",
@@ -71,7 +71,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "Blessing Udo",
       "email": "blessing@academy.com",
       "password": "Student123!",
@@ -81,7 +81,7 @@
       "enrolledDate": "2026-02-03"
     },
     {
-      "id": 9,
+      "id": "9",
       "name": "Kalu Nwachukwu",
       "email": "kalu@academy.com",
       "password": "Student123!",
@@ -93,7 +93,7 @@
   ],
   "cohorts": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Frontend Engineering - Cohort 3",
       "startDate": "2026-02-03",
       "endDate": "2026-06-30",
@@ -102,14 +102,113 @@
     }
   ],
   "attendance": [
-    {"id": 1, "studentId": 2, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T08:55:00", "note": ""},
-    {"id": 9, "studentId": 2, "cohortId": 1, "date": "2026-04-03", "status": "present", "checkInTime": "2026-02-03T08:55:00", "note": ""},
-    {"id": 2, "studentId": 3, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:02:00", "note": ""},
-    {"id": 3, "studentId": 4, "cohortId": 1, "date": "2026-02-03", "status": "late", "checkInTime": "2026-02-03T09:35:00", "note": "Traffic delay"},
-    {"id": 4, "studentId": 5, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:10:00", "note": ""},
-    {"id": 5, "studentId": 6, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T08:58:00", "note": ""},
-    {"id": 6, "studentId": 7, "cohortId": 1, "date": "2026-02-03", "status": "absent", "note": ""},
-    {"id": 7, "studentId": 8, "cohortId": 1, "date": "2026-02-03", "status": "present", "checkInTime": "2026-02-03T09:05:00", "note": ""}
-  ]
+    {
+      "id": "1",
+      "studentId": 2,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T08:55:00",
+      "note": ""
+    },
+    {
+      "id": "9",
+      "studentId": 2,
+      "cohortId": 1,
+      "date": "2026-04-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T08:55:00",
+      "note": ""
+    },
+    {
+      "id": "2",
+      "studentId": 3,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T09:02:00",
+      "note": ""
+    },
+    {
+      "id": "3",
+      "studentId": 4,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "late",
+      "checkInTime": "2026-02-03T09:35:00",
+      "note": "Traffic delay"
+    },
+    {
+      "id": "4",
+      "studentId": 5,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T09:10:00",
+      "note": ""
+    },
+    {
+      "id": "5",
+      "studentId": 6,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T08:58:00",
+      "note": ""
+    },
+    {
+      "id": "6",
+      "studentId": 7,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "absent",
+      "note": ""
+    },
+    {
+      "id": "7",
+      "studentId": 8,
+      "cohortId": 1,
+      "date": "2026-02-03",
+      "status": "present",
+      "checkInTime": "2026-02-03T09:05:00",
+      "note": ""
+    },
+    {
+      "studentId": "2",
+      "cohortId": 1,
+      "date": "2026-04-30",
+      "status": "present",
+      "checkInTime": "2026-04-30T14:00:34.994Z",
+      "note": "",
+      "id": "nsTIYTLr0PU"
+    },
+    {
+      "studentId": "2",
+      "cohortId": 1,
+      "date": "2026-04-30",
+      "status": "present",
+      "checkInTime": "2026-04-30T14:07:35.873Z",
+      "note": "",
+      "id": "uOU7kIuVpJ4"
+    },
+    {
+      "studentId": "2",
+      "cohortId": 1,
+      "date": "2026-04-30",
+      "status": "present",
+      "checkInTime": "2026-04-30T14:11:37.838Z",
+      "note": "",
+      "id": "b_fqH1bNMB4"
+    },
+    {
+      "studentId": "2",
+      "cohortId": 1,
+      "date": "2026-05-04",
+      "status": "late",
+      "checkInTime": "2026-05-04T07:55:33.460Z",
+      "note": "",
+      "id": "GDtoi7BgnQ0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
- 

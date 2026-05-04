@@ -41,6 +41,8 @@ export default function StudentCheckInPage() {
       .finally(() => setLoading(false));
   }, [router]);
 
+  console.log('Today record:', todayRecord);
+
   async function handleCheckIn() {
     if (!user || !user.cohortId) return;
     setSubmitting(true);
